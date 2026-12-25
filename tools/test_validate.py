@@ -105,7 +105,7 @@ class ValidateTest(unittest.TestCase):
         self.root = make_root(self.tmp)
         models = json.loads((self.root / "agent-models.json").read_text(encoding="utf-8"))
         models["agents"]["demo-agent"] = {
-            "model": "claude-sonnet-5-5",
+            "model": "claude-sonnet-5-6",
             "effort": "medium",
             "codex": {"model": "gpt-6-astra", "effort": "high"},
             "agy": {"model": "flash"},
@@ -520,7 +520,7 @@ class ModelTableTest(unittest.TestCase):
         (self.root / "agents" / f"{name}.md").write_text(text, encoding="utf-8")
         models = self.load()
         models["agents"][name] = {
-            "model": "claude-sonnet-5-5", "effort": "medium",
+            "model": "claude-sonnet-5-6", "effort": "medium",
             "codex": {"model": "gpt-6-astra", "effort": "high"}, "agy": {"model": "flash"},
         }
         self.save(models)

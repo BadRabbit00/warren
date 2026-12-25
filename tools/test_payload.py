@@ -128,7 +128,7 @@ def add_probes(root: Path, *probes: Probe) -> None:
         )
         (root / "agents" / f"{probe.name}.md").write_text(text, encoding="utf-8")
         models["agents"][probe.name] = {
-            "model": "claude-sonnet-5-5", "effort": "medium",
+            "model": "claude-sonnet-5-6", "effort": "medium",
             "codex": {"model": "gpt-6-astra", "effort": "high"}, "agy": {"model": "flash"},
         }
     models_path.write_text(json.dumps(models), encoding="utf-8")
@@ -388,7 +388,7 @@ class AgentSetTest(unittest.TestCase):
         self.assertEqual(fm["model"], "sonnet")
         self.assertEqual(fm["effort"], "medium")
         pin = json.loads((REPO / "agent-models.json").read_text(encoding="utf-8"))["agents"]["language-reviewer"]
-        self.assertEqual(pin["model"], "claude-sonnet-5-5")
+        self.assertEqual(pin["model"], "claude-sonnet-5-6")
         self.assertEqual(pin["effort"], "medium")
 
     def test_validate_json_drops_rust_patterns_and_raises_output_style_limit(self) -> None:
