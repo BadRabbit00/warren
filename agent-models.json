@@ -1,5 +1,5 @@
 {
-  "$comment": "Pinned Claude model + effort per agent installed by the br payload. Every agent in agents/ must be listed, or the build fails. Aliases map: sonnet=claude-sonnet-5-6, opus=claude-opus-5-6, haiku=claude-haiku-5-5, fable=claude-fable-5-1. Each agent also carries codex {model, effort} and agy {model}: agy accepts only the tiers inherit|flash_lite|flash|pro; codex model_reasoning_effort (effort) must be in allowedEffort.",
+  "$comment": "Pinned Claude model + effort per agent installed by the br payload. Every agent in agents/ must be listed, or the build fails. Aliases map: sonnet=claude-sonnet-5-6, opus=claude-opus-5-6, haiku=claude-haiku-5-5, fable=claude-fable-5-2. Each agent also carries codex {model, effort} and agy {model}: agy accepts only the tiers inherit|flash_lite|flash|pro; codex model_reasoning_effort (effort) must be in allowedEffort.",
   "agents": {
     "presenter": {
       "model": "claude-sonnet-5-6",
